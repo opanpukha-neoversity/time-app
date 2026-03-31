@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Current Time</title>
+    </head>
+    <body>
+        <h1>Current time</h1>
+        <p th:text="${time + ' ' + timezone}">2022-01-05 12:05:01 UTC</p>
+    </body>
+</html>
